@@ -19,6 +19,10 @@ categories:
 labels:
 
 projects:
+  - name: "git-wrapped"
+    github_id: "chanceline-max/git-wrapped"
+    category: "html-generation"
+    labels:
   - name: "lxml"
     github_id: "lxml/lxml"
     category: "html-generation"
